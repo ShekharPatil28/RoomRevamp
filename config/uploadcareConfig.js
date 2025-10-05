@@ -1,0 +1,1 @@
+export const uploadcarePublicKey = "e6b79ac2ecadcf534b55";
